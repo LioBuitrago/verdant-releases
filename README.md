@@ -2,7 +2,7 @@
 
 This repository contains the public binary releases for **Verdant**, a mental operating system for people who think in systems.
 
-→ [verdant.plus](https://verdant.plus) · [Beta access](https://verdant.plus/beta)
+→ [verdant.plus](https://verdant.plus)
 
 ---
 
