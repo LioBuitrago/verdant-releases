@@ -1,38 +1,39 @@
-# Verdant — Releases
+# Kairos — releases
 
-This repository contains the public binary releases for **Verdant**, a mental operating system for people who think in systems.
+Public builds of **Kairos**, a desktop habitat for thinking through long projects. Formerly Verdant.
 
-→ [verdant.plus](https://verdant.plus)
-
----
+→ [verdant.plus](https://verdant.plus) · [try the demo](https://verdant.plus/demo)
 
 ## Download
 
-Go to [Releases](https://github.com/LioBuitrago/verdant-releases/releases/latest) and download the file for your OS:
+[Latest release](https://github.com/LioBuitrago/verdant-releases/releases/latest):
 
-| OS | File |
-|----|------|
-| Linux | `Verdant_x.x.x_amd64.AppImage` or `.deb` |
-| Windows | `Verdant_x.x.x_x64-setup.exe` |
-| macOS | `Verdant_x.x.x_universal.dmg` |
+| System | File |
+|---|---|
+| Linux | `Kairos_x.y.z_amd64.AppImage` · `.deb` · `.rpm` |
+| Windows | `Kairos_x.y.z_x64-setup.exe` |
+| macOS (Apple Silicon) | `Kairos_x.y.z_aarch64.dmg` |
 
-## Installation
+The app updates itself; updates are verified with a minisign signature.
 
-**Linux (AppImage)**
+## Install
 
-    chmod +x Verdant_*.AppImage && ./Verdant_*.AppImage
+**Linux**
 
-**Linux (.deb)**
+    chmod +x Kairos_*.AppImage && ./Kairos_*.AppImage
+    sudo dpkg -i Kairos_*.deb        # Debian, Ubuntu
+    sudo rpm -i Kairos-*.rpm         # Fedora, openSUSE
 
-    sudo dpkg -i Verdant_*.deb
+**Windows** — run the installer. The installer is not code-signed yet, so SmartScreen may warn: choose *More info → Run anyway*.
 
-**Windows**
-Run the `.exe` installer. If Windows SmartScreen appears, click "More info" then "Run anyway". The executable is digitally signed.
-
-**macOS**
-Open the `.dmg`, drag Verdant to Applications.
+**macOS** — open the `.dmg` and drag Kairos to Applications. The app is not notarized yet: the first time, right-click it and choose *Open*.
 
 ---
 
-Source code is developed privately. This repo exists solely for distributing public builds.
-Questions or feedback: hi@verdant.plus
+## En español
+
+Descarga la [última versión](https://github.com/LioBuitrago/verdant-releases/releases/latest) para tu sistema (tabla de arriba). Los instaladores todavía no están firmados: en Windows elige *Más información → Ejecutar de todas formas*; en macOS, la primera vez, clic derecho sobre la app → *Abrir*. La app se actualiza sola.
+
+---
+
+The source is developed privately; this repository only distributes builds. Questions: hi@verdant.plus
